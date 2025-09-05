@@ -1,0 +1,24 @@
+# Core
+langchain
+langchain-community
+langchain-groq
+faiss-cpu
+
+# Embeddings
+openai
+sentence-transformers
+
+# Data loaders
+pypdf
+pdfplumber
+
+# UI
+streamlit
+
+# Evaluation
+ragas
+datasets
+rouge-score
+# Utils
+tqdm
+python-dotenv
